@@ -27,7 +27,7 @@ function advance(){
  if(mode==='ended'||mode==='choose'||mode==='transition')return;
  if(mode==='typing'){ready();return}
  if(mode==='fake'){frame.classList.remove('black');mode='line'}
- if(!queue.length){if(after==='garden'){mode='transition';location.href='./etoile-garden.html';return}if(after==='end'){frame.classList.add('black','ended');mode='ended';return}mode='choose';choices.hidden=false;next.hidden=true;return}
+ if(!queue.length){if(after==='garden'){mode='transition';location.href='./etoile-garden.html?intro=1';return}if(after==='end'){frame.classList.add('black','ended');mode='ended';return}mode='choose';choices.hidden=false;next.hidden=true;return}
  let t=queue.shift();mode='line';next.hidden=true;
  if(t==='@fake'){frame.classList.add('black');mode='fake';return}
  if(t==='@end'){frame.classList.add('black','ended');mode='ended';return}
